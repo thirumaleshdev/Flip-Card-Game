@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Flip Card Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="topbar">
+      <h1>Flip Card Game</h1>
+      <div class="controls">
+        <div class="scoreboard">
+          <div class="player" id="player1">
+            <div class="player-label">Player 1</div>
+            <div class="player-score" id="score1">0</div>
+          </div>
+          <div class="vs">vs</div>
+          <div class="player" id="player2">
+            <div class="player-label">Player 2</div>
+            <div class="player-score" id="score2">0</div>
+          </div>
+        </div>
+
+        <div class="meta">
+          <div class="moves">Moves: <span id="moves">0</span></div>
+          <button id="restart" class="btn">Restart Game</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="board-wrap">
+      <div id="board" class="board" aria-live="polite"></div>
+    </section>
+
+    <div id="message" class="message hidden" role="status" aria-live="polite">
+      <div id="message-text"></div>
+      <button id="message-restart" class="btn">Play Again</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
